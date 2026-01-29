@@ -8,6 +8,7 @@ license = "MIT"
 readme = "README.md"
 keywords = ["game", "voxel", "minecraft", "wgpu", "graphics"]
 categories = ["games", "rendering::engine"]
+default-run = "rustcraft"
 
 [dependencies]
 wgpu = "0.19"
